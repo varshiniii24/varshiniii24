@@ -1,16 +1,72 @@
-## Hi there 👋
+# 👋 Hi, I'm Amrutha Varshini M S!
 
-<!--
-**varshiniii24/varshiniii24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 MCA Student | Aspiring IT Professional
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about technology, continuous learning, and building practical projects. I'm currently exploring different areas of Information Technology and developing my technical skills through hands-on experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 MCA Student.
+- 💡 Interested in exploring multiple IT domains.
+- 📊 Exploring Data Analytics and Business Analytics.
+- 🌐 Interested in Web and Frontend Development.
+- 🔐 Exploring Cybersecurity.
+- 📚 Interested in Computer Science learning and teaching.
+- 🚀 Learning by building practical projects.
+
+## 🛠️ Technical Skills
+
+**Programming & Data**
+- Python
+- SQL
+- Excel
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+- React
+
+## 🎯 Areas of Interest
+
+- Data Analytics & Business Intelligence
+- Web Development & Frontend Development
+- Cybersecurity & Security Analysis
+- Computer Science Education
+
+## 🚀 My Projects
+
+### 1. EGRCP Platform
+Enterprise Governance, Risk & Compliance Platform.
+
+- A project focused on governance, risk and compliance.
+- Repository: [View Project](https://github.com/varshiniii24/egrcp-platform)
+
+### 2. Retail Sales Performance Analysis
+- Analysing supermarket sales data.
+- Exploring sales trends, customer behaviour and business performance.
+- Tools: Excel, SQL, Python and Power BI.
+- Status: In Progress.
+
+## 📚 Currently Learning
+
+- SQL for data analysis
+- Python for practical applications
+- Frontend development
+- Data visualization
+- Cybersecurity fundamentals
+
+## 🌱 My Goal
+
+To become a skilled IT professional by exploring different technologies, solving real-world problems, building meaningful projects and continuously improving my knowledge.
+
+## 🤝 Connect With Me
+
+- GitHub: [@varshiniii24](https://github.com/varshiniii24)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/amrutha-varshini-m-s/)
+
+---
+
+⭐ Thank you for visiting my profile! Feel free to explore my repositories and follow my learning journey.
